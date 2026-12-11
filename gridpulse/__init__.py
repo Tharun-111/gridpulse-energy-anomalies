@@ -1,0 +1,1 @@
+"""Hourly electricity anomaly screening."""
